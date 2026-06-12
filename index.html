@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Berkarya Untuk Indonesia — Mahreen Indonesia Internship</title>
+    <meta name="description" content="Mahreen Indonesia Internship Batch 1 — Program untuk generasi muda Indonesia berkarya lewat kreativitas dan teknologi.">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,7 +13,7 @@
 </head>
 <body>
 
-    <!-- ===================== ANIMATED BACKGROUND ===================== -->
+    <!-- BG -->
     <div class="bg-canvas" aria-hidden="true">
         <div class="orb orb-1"></div>
         <div class="orb orb-2"></div>
@@ -21,11 +22,14 @@
         <div class="noise-layer"></div>
     </div>
 
-    <!-- ===================== NAVBAR ===================== -->
+    <!-- NAVBAR -->
     <nav class="navbar" id="navbar">
         <div class="nav-container">
             <a href="#" class="nav-logo">
-                <span class="logo-dot"></span>
+                <span class="logo-flag">
+                    <span class="flag-red"></span>
+                    <span class="flag-white"></span>
+                </span>
                 <span class="logo-text">Mahreen<em>Indonesia</em></span>
             </a>
             <ul class="nav-links" role="list">
@@ -46,45 +50,62 @@
         </div>
     </nav>
 
-    <!-- ===================== HERO SECTION ===================== -->
+    <!-- HERO -->
     <header id="hero" class="hero">
         <div class="hero-container">
 
-            <!-- Left: Copy -->
             <div class="hero-copy reveal">
                 <div class="hero-eyebrow">
                     <span class="eyebrow-dot"></span>
-                    Mahreen Indonesia · Internship Batch 1
+                    Mahreen Indonesia · Internship Batch 1 · 2026
                 </div>
-                <h1 class="hero-title">
-                    <span class="title-line">Berkarya</span>
-                    <span class="title-line italic-serif">Untuk</span>
-                    <span class="title-line">Indonesia</span>
+                <h1 class="hero-title" id="heroTitle">
+                    <span class="title-line tl-1">Berkarya</span>
+                    <span class="title-line tl-2 italic-serif">Untuk</span>
+                    <span class="title-line tl-3">Indonesia<span class="title-accent">.</span></span>
                 </h1>
                 <p class="hero-desc">
-                    Generasi muda yang kreatif, inovatif, dan berani — bergabunglah
-                    dalam gerakan membangun Indonesia digital yang inklusif dan berdampak nyata.
+                    Satu ide bisa mengubah jutaan hidup. Bergabunglah dalam gerakan
+                    generasi muda Indonesia yang membangun masa depan lewat
+                    <span class="text-shine">kreativitas</span> dan <span class="text-shine">teknologi</span>.
                 </p>
                 <div class="hero-actions">
-                    <a href="#cta" class="btn-primary">Mulai Berkarya</a>
-                    <a href="#tentang" class="btn-ghost">Lihat Program <span class="arrow">↓</span></a>
+                    <a href="#cta" class="btn-primary">
+                        <span class="btn-icon">✦</span> Mulai Berkarya
+                    </a>
+                    <a href="#tentang" class="btn-ghost">Pelajari Program <span class="arrow">↓</span></a>
+                </div>
+
+                <!-- Mini flag strip -->
+                <div class="flag-strip" aria-hidden="true">
+                    <span class="fs-dot fs-red"></span>
+                    <span class="fs-dot fs-red"></span>
+                    <span class="fs-dot fs-red"></span>
+                    <span class="fs-dot fs-white"></span>
+                    <span class="fs-dot fs-white"></span>
+                    <span class="fs-dot fs-white"></span>
+                    <span class="fs-label">Dibuat dengan bangga untuk Indonesia</span>
                 </div>
             </div>
 
-            <!-- Right: Visual Card Stack -->
+            <!-- Hero Visual -->
             <div class="hero-visual reveal reveal-delay-1">
                 <div class="visual-card card-back-2"></div>
                 <div class="visual-card card-back-1"></div>
-                <div class="visual-card card-main">
-                    <div class="card-label">Program Internship</div>
-                    <div class="card-title-area">
-                        <div class="card-icon-big">🇮🇩</div>
-                        <div>
-                            <div class="card-program-name">Batch 1 — 2026</div>
-                            <div class="card-company">Mahreen Indonesia</div>
-                        </div>
+                <div class="visual-card card-main" id="heroCard">
+                    <div class="card-top-bar">
+                        <div class="card-dot cd-red"></div>
+                        <div class="card-dot cd-gold"></div>
+                        <div class="card-dot cd-green"></div>
+                        <div class="card-label-top">internship.mahreenindonesia.com</div>
                     </div>
+
+                    <div class="card-hero-flag" aria-hidden="true">🇮🇩</div>
+                    <div class="card-program-name">Mahreen Indonesia</div>
+                    <div class="card-batch">Internship Batch 1 — 2026</div>
+
                     <div class="card-divider"></div>
+
                     <div class="card-stats-row">
                         <div class="card-stat">
                             <div class="cs-num">24<span>jam</span></div>
@@ -92,84 +113,120 @@
                         </div>
                         <div class="card-stat">
                             <div class="cs-num">3</div>
-                            <div class="cs-label">Seksi Landing</div>
+                            <div class="cs-label">Seksi Wajib</div>
                         </div>
                         <div class="card-stat">
-                            <div class="cs-num">∞</div>
-                            <div class="cs-label">Kesempatan</div>
+                            <div class="cs-num">30<span>%</span></div>
+                            <div class="cs-label">Bobot Kreativitas</div>
                         </div>
                     </div>
+
+                    <div class="card-divider"></div>
+
                     <div class="card-tags">
-                        <span class="tag">Kreativitas</span>
-                        <span class="tag">Teknologi</span>
-                        <span class="tag">Dampak Sosial</span>
+                        <span class="tag tag-red">Kreativitas</span>
+                        <span class="tag tag-gold">Teknologi</span>
+                        <span class="tag tag-cyan">Dampak Sosial</span>
                     </div>
+
                     <div class="card-progress">
-                        <div class="progress-label">Posisi terisi</div>
+                        <div class="progress-meta">
+                            <span class="progress-label">Kuota pendaftar terisi</span>
+                            <span class="progress-pct">72%</span>
+                        </div>
                         <div class="progress-bar"><div class="progress-fill"></div></div>
-                        <div class="progress-pct">72%</div>
+                    </div>
+
+                    <div class="card-cta-mini">
+                        <a href="#cta" class="card-btn-mini">Daftar Sekarang →</a>
                     </div>
                 </div>
             </div>
 
         </div>
 
-        <!-- Scroll indicator -->
         <div class="scroll-hint" aria-hidden="true">
             <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
             <span>Gulir ke bawah</span>
         </div>
     </header>
 
-    <!-- ===================== TENTANG PROGRAM ===================== -->
+    <!-- TENTANG PROGRAM -->
     <section id="tentang" class="about">
         <div class="container">
 
-            <div class="section-eyebrow reveal">Tentang Program</div>
-            <div class="about-header reveal">
-                <h2 class="section-title">
-                    Membangun <em class="serif-italic">masa depan</em><br>lewat kreasi digital
-                </h2>
-                <p class="section-sub">
-                    Mahreen Indonesia percaya bahwa setiap generasi muda Indonesia memiliki potensi
-                    luar biasa — kami hadir untuk menjadi jembatan antara ide dan dampak nyata.
-                </p>
+            <div class="about-intro">
+                <div class="about-intro-left reveal">
+                    <div class="section-eyebrow">Tentang Program</div>
+                    <h2 class="section-title">
+                        Membangun <em class="serif-italic">masa depan</em><br>
+                        lewat kreasi digital
+                    </h2>
+                </div>
+                <div class="about-intro-right reveal reveal-delay-1">
+                    <p class="section-sub">
+                        Mahreen Indonesia hadir sebagai jembatan antara potensi generasi muda
+                        dan dampak nyata di masyarakat. Program ini bukan sekadar internship —
+                        ini adalah gerakan kolektif untuk Indonesia yang lebih baik.
+                    </p>
+                    <div class="about-meta-pills">
+                        <span class="meta-pill">Creative Agency</span>
+                        <span class="meta-pill">Cimahi, Jawa Barat</span>
+                        <span class="meta-pill">Est. 2026</span>
+                    </div>
+                </div>
             </div>
 
             <!-- Feature Cards -->
             <div class="about-grid">
-
-                <div class="about-card reveal">
+                <div class="about-card ac-featured reveal">
                     <div class="ac-number">01</div>
-                    <div class="ac-icon" aria-hidden="true">💡</div>
+                    <div class="ac-icon-wrap">
+                        <div class="ac-icon-bg ac-bg-gold"></div>
+                        <span class="ac-icon" aria-hidden="true">💡</span>
+                    </div>
                     <h3 class="ac-title">Kreativitas Tanpa Batas</h3>
-                    <p class="ac-desc">Kami percaya ide terbaik lahir dari pemuda yang berani berpikir berbeda. Program ini memberi ruang bagi kreasi autentik yang menjawab permasalahan nyata di masyarakat.</p>
-                    <div class="ac-highlight">Ekplorasi · Inovasi · Ekspresi</div>
+                    <p class="ac-desc">Ide terbaik lahir dari pemuda yang berani berpikir berbeda. Program ini memberi ruang eksplorasi autentik yang menjawab masalah nyata masyarakat — tanpa batas platform, tanpa batas ekspresi.</p>
+                    <div class="ac-tags">
+                        <span>Eksplorasi</span><span>Inovasi</span><span>Ekspresi</span>
+                    </div>
+                    <div class="ac-border-line ac-line-gold"></div>
                 </div>
 
                 <div class="about-card reveal reveal-delay-1">
                     <div class="ac-number">02</div>
-                    <div class="ac-icon" aria-hidden="true">🚀</div>
+                    <div class="ac-icon-wrap">
+                        <div class="ac-icon-bg ac-bg-cyan"></div>
+                        <span class="ac-icon" aria-hidden="true">🚀</span>
+                    </div>
                     <h3 class="ac-title">Teknologi Sebagai Kendaraan</h3>
-                    <p class="ac-desc">Teknologi bukan tujuan, melainkan alat. Kamu akan belajar memanfaatkan web development modern untuk menghadirkan solusi yang skalabel, inklusif, dan berdampak luas.</p>
-                    <div class="ac-highlight">Web · Mobile · Digital Product</div>
+                    <p class="ac-desc">Teknologi bukan tujuan, melainkan alat. Manfaatkan web modern untuk menghadirkan solusi yang skalabel, inklusif, dan berdampak luas bagi Indonesia.</p>
+                    <div class="ac-tags">
+                        <span>Web</span><span>Mobile</span><span>Digital</span>
+                    </div>
+                    <div class="ac-border-line ac-line-cyan"></div>
                 </div>
 
                 <div class="about-card reveal reveal-delay-2">
                     <div class="ac-number">03</div>
-                    <div class="ac-icon" aria-hidden="true">🤝</div>
+                    <div class="ac-icon-wrap">
+                        <div class="ac-icon-bg ac-bg-red"></div>
+                        <span class="ac-icon" aria-hidden="true">🤝</span>
+                    </div>
                     <h3 class="ac-title">Dampak Sosial yang Nyata</h3>
                     <p class="ac-desc">Setiap baris kode yang kamu tulis bisa mengubah kehidupan seseorang. Program ini mendorong karya yang berpihak pada masyarakat — bukan sekadar portofolio.</p>
-                    <div class="ac-highlight">Komunitas · Keberlanjutan · Perubahan</div>
+                    <div class="ac-tags">
+                        <span>Komunitas</span><span>Perubahan</span><span>Keberlanjutan</span>
+                    </div>
+                    <div class="ac-border-line ac-line-red"></div>
                 </div>
-
             </div>
 
-            <!-- Inline Quote / Manifesto -->
+            <!-- Manifesto -->
             <div class="manifesto-block reveal">
-                <div class="manifesto-line" aria-hidden="true"></div>
+                <div class="manifesto-ornament" aria-hidden="true">"</div>
                 <blockquote class="manifesto-quote">
-                    "Satu baris kode yang tepat bisa mengubah cara jutaan orang menjalani hidup mereka."
+                    Satu baris kode yang tepat bisa mengubah cara jutaan orang menjalani hidup mereka.
                 </blockquote>
                 <div class="manifesto-attr">— Mahreen Indonesia, Creative Digital Social Company</div>
             </div>
@@ -177,78 +234,100 @@
         </div>
     </section>
 
-    <!-- ===================== DAMPAK SECTION (Stats) ===================== -->
+    <!-- DAMPAK -->
     <section id="dampak" class="impact">
         <div class="container">
-            <div class="section-eyebrow reveal" style="text-align:center;">Mengapa Bergabung?</div>
-            <h2 class="section-title text-center reveal">
-                Lebih dari sekedar <em class="serif-italic">internship</em>
-            </h2>
+
+            <div class="impact-header reveal">
+                <div class="section-eyebrow" style="text-align:center">Mengapa Bergabung?</div>
+                <h2 class="section-title text-center">
+                    Lebih dari sekadar <em class="serif-italic">internship</em>
+                </h2>
+            </div>
 
             <div class="impact-grid">
                 <div class="impact-card reveal">
+                    <div class="ic-glow ic-glow-gold"></div>
                     <div class="ic-icon" aria-hidden="true">🌱</div>
-                    <div class="ic-val counter" data-target="100">0</div>
-                    <div class="ic-unit">%</div>
+                    <div class="ic-num-row">
+                        <span class="ic-val counter" data-target="100">0</span>
+                        <span class="ic-unit">%</span>
+                    </div>
                     <div class="ic-label">Pengembangan Diri</div>
-                    <div class="ic-desc">Setiap peserta berkembang secara teknis maupun profesional sepanjang program berlangsung.</div>
+                    <div class="ic-desc">Setiap peserta tumbuh secara teknis dan profesional sepanjang program berlangsung.</div>
                 </div>
                 <div class="impact-card reveal reveal-delay-1">
+                    <div class="ic-glow ic-glow-red"></div>
                     <div class="ic-icon" aria-hidden="true">🏆</div>
-                    <div class="ic-val counter" data-target="30">0</div>
-                    <div class="ic-unit">%</div>
+                    <div class="ic-num-row">
+                        <span class="ic-val counter" data-target="30">0</span>
+                        <span class="ic-unit">%</span>
+                    </div>
                     <div class="ic-label">Bobot Kreativitas</div>
-                    <div class="ic-desc">Kreativitas adalah aspek terbesar dalam sistem penilaian — ungkap visimu dengan bebas.</div>
+                    <div class="ic-desc">Kreativitas dinilai paling tinggi — ungkap visimu sebebas-bebasnya.</div>
                 </div>
                 <div class="impact-card reveal reveal-delay-2">
-                    <div class="ic-icon" aria-hidden="true">📱</div>
-                    <div class="ic-val counter" data-target="1">0</div>
-                    <div class="ic-unit">×24 Jam</div>
+                    <div class="ic-glow ic-glow-cyan"></div>
+                    <div class="ic-icon" aria-hidden="true">⚡</div>
+                    <div class="ic-num-row">
+                        <span class="ic-val counter" data-target="24">0</span>
+                        <span class="ic-unit">jam</span>
+                    </div>
                     <div class="ic-label">Waktu Pengerjaan</div>
-                    <div class="ic-desc">Satu hari penuh untuk buktikan kemampuanmu. Fokus, selesaikan, dan kirimkan karyamu.</div>
+                    <div class="ic-desc">Satu hari penuh untuk buktikan kemampuanmu. Fokus dan selesaikan.</div>
                 </div>
                 <div class="impact-card reveal reveal-delay-3">
+                    <div class="ic-glow ic-glow-purple"></div>
                     <div class="ic-icon" aria-hidden="true">🌏</div>
-                    <div class="ic-val counter" data-target="5">0</div>
-                    <div class="ic-unit">+</div>
+                    <div class="ic-num-row">
+                        <span class="ic-val counter" data-target="5">0</span>
+                        <span class="ic-unit">+</span>
+                    </div>
                     <div class="ic-label">Platform Didukung</div>
-                    <div class="ic-desc">HTML/CSS, WordPress, Wix, Framer, dan platform lain — kamu bebas memilih senjatamu.</div>
+                    <div class="ic-desc">HTML/CSS, WordPress, Wix, Framer, dan platform pilihanmu sendiri.</div>
                 </div>
             </div>
 
-            <!-- Timeline / Alur -->
+            <!-- Timeline -->
             <div class="timeline reveal">
-                <div class="tl-header">Alur Seleksi</div>
+                <div class="tl-header">
+                    <span class="tl-eyebrow">Alur Seleksi</span>
+                    <p class="tl-sub">4 langkah menuju tim kreatif Mahreen Indonesia</p>
+                </div>
                 <div class="tl-steps">
-                    <div class="tl-step">
+                    <div class="tl-item">
+                        <div class="tl-num">01</div>
                         <div class="tl-dot"></div>
-                        <div class="tl-content">
+                        <div class="tl-body">
                             <div class="tl-title">Terima Soal</div>
-                            <div class="tl-desc">Pelajari brief dan mulai rencanakan karya terbaikmu.</div>
+                            <div class="tl-desc">Baca brief, rencanakan konsep, dan tentukan platform yang akan digunakan.</div>
                         </div>
                     </div>
                     <div class="tl-connector"></div>
-                    <div class="tl-step">
+                    <div class="tl-item">
+                        <div class="tl-num">02</div>
                         <div class="tl-dot"></div>
-                        <div class="tl-content">
+                        <div class="tl-body">
                             <div class="tl-title">Kerjakan & Deploy</div>
-                            <div class="tl-desc">Buat landing page dan publish ke URL publik dalam 24 jam.</div>
+                            <div class="tl-desc">Buat landing page bertema "Berkarya Untuk Indonesia" dan publish ke URL publik.</div>
                         </div>
                     </div>
                     <div class="tl-connector"></div>
-                    <div class="tl-step">
+                    <div class="tl-item">
+                        <div class="tl-num">03</div>
                         <div class="tl-dot"></div>
-                        <div class="tl-content">
+                        <div class="tl-body">
                             <div class="tl-title">Upload & Tag</div>
-                            <div class="tl-desc">Unggah karya ke Instagram, tag @mahreenindonesia.</div>
+                            <div class="tl-desc">Unggah karya ke Instagram, tag @mahreenindonesia, dan submit form pengumpulan.</div>
                         </div>
                     </div>
                     <div class="tl-connector"></div>
-                    <div class="tl-step">
+                    <div class="tl-item">
+                        <div class="tl-num tl-num-gold">04</div>
                         <div class="tl-dot tl-dot-gold"></div>
-                        <div class="tl-content">
+                        <div class="tl-body">
                             <div class="tl-title">Lolos & Bergabung 🎉</div>
-                            <div class="tl-desc">Tim seleksi mengevaluasi dan peserta terpilih bergabung bersama kami.</div>
+                            <div class="tl-desc">Tim seleksi mengevaluasi dan peserta terpilih resmi bergabung bersama kami.</div>
                         </div>
                     </div>
                 </div>
@@ -257,54 +336,73 @@
         </div>
     </section>
 
-    <!-- ===================== CTA SECTION ===================== -->
+    <!-- CTA -->
     <section id="cta" class="cta">
         <div class="container">
             <div class="cta-box reveal">
 
-                <div class="cta-deco-1" aria-hidden="true">✦</div>
-                <div class="cta-deco-2" aria-hidden="true">✦</div>
+                <!-- Decorative corner marks -->
+                <span class="cta-corner cc-tl" aria-hidden="true"></span>
+                <span class="cta-corner cc-tr" aria-hidden="true"></span>
+                <span class="cta-corner cc-bl" aria-hidden="true"></span>
+                <span class="cta-corner cc-br" aria-hidden="true"></span>
 
-                <div class="cta-eyebrow">Ini saatnya</div>
-                <h2 class="cta-title">
-                    Jadilah bagian dari<br>
-                    <em class="serif-italic cta-em">perubahan nyata</em>
-                </h2>
-                <p class="cta-desc">
-                    Ribuan ide menunggu untuk diwujudkan. Satu keputusan hari ini bisa mengubah
-                    perjalanan kariermu — dan mungkin, hidup orang lain di Indonesia.
-                </p>
+                <div class="cta-inner">
+                    <div class="cta-eyebrow">Peluang Emas</div>
+                    <h2 class="cta-title">
+                        Jadilah arsitek<br>
+                        <em class="serif-italic cta-em">perubahan nyata</em>
+                    </h2>
+                    <p class="cta-desc">
+                        Jangan sekadar menjadi pengguna teknologi. Bergabunglah bersama
+                        Mahreen Indonesia dan bangun portofolio yang memberi dampak bagi bangsa.
+                    </p>
 
-                <div class="cta-checklist">
-                    <div class="cta-check"><span class="check-icon">✓</span> Bebas menggunakan teknologi apapun</div>
-                    <div class="cta-check"><span class="check-icon">✓</span> Penilaian berbasis kreativitas & dampak</div>
-                    <div class="cta-check"><span class="check-icon">✓</span> Karya menjadi milik kamu sepenuhnya</div>
-                    <div class="cta-check"><span class="check-icon">✓</span> Bergabung dengan tim kreatif nasional</div>
-                </div>
+                    <div class="cta-grid">
+                        <div class="cta-checklist">
+                            <div class="cta-check"><span class="check-icon">✓</span> Bebas pakai teknologi apapun</div>
+                            <div class="cta-check"><span class="check-icon">✓</span> Dinilai dari kreativitas & dampak</div>
+                            <div class="cta-check"><span class="check-icon">✓</span> Karya milikmu sepenuhnya</div>
+                            <div class="cta-check"><span class="check-icon">✓</span> Bergabung dengan tim kreatif nasional</div>
+                        </div>
+                        <div class="cta-score-box">
+                            <div class="csb-title">Sistem Penilaian</div>
+                            <div class="score-row"><span class="sr-label">Kreativitas</span><div class="sr-bar"><div class="sr-fill" style="width:30%"></div></div><span class="sr-pct">30%</span></div>
+                            <div class="score-row"><span class="sr-label">Kesesuaian Brief</span><div class="sr-bar"><div class="sr-fill" style="width:25%"></div></div><span class="sr-pct">25%</span></div>
+                            <div class="score-row"><span class="sr-label">Kualitas Hasil</span><div class="sr-bar"><div class="sr-fill" style="width:25%"></div></div><span class="sr-pct">25%</span></div>
+                            <div class="score-row"><span class="sr-label">Komunikasi Ide</span><div class="sr-bar"><div class="sr-fill" style="width:10%"></div></div><span class="sr-pct">10%</span></div>
+                            <div class="score-row"><span class="sr-label">Kerapihan</span><div class="sr-bar"><div class="sr-fill" style="width:10%"></div></div><span class="sr-pct">10%</span></div>
+                        </div>
+                    </div>
 
-                <div class="cta-actions">
-                    <a href="https://bit.ly/FormTestPsikotestMahreenIndonesia" target="_blank" rel="noopener" class="btn-cta-main">
-                        Kirim Karya Saya →
-                    </a>
-                    <a href="https://www.mahreenindonesia.com" target="_blank" rel="noopener" class="btn-cta-ghost">
-                        Kunjungi Website
-                    </a>
-                </div>
+                    <div class="cta-actions">
+                        <a href="https://bit.ly/FormTestPsikotestMahreenIndonesia" target="_blank" rel="noopener" class="btn-cta-main">
+                            Kirim Karya Saya →
+                        </a>
+                        <a href="https://www.mahreenindonesia.com" target="_blank" rel="noopener" class="btn-cta-ghost">
+                            Kunjungi Website
+                        </a>
+                    </div>
 
-                <div class="cta-urgency">
-                    ⏰ Waktu pengerjaan maksimal <strong>1 × 24 jam</strong> sejak soal diterima
+                    <div class="cta-urgency">
+                        ⏰ Waktu pengerjaan maksimal <strong>1 × 24 jam</strong> sejak soal diterima
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ===================== FOOTER ===================== -->
+    <!-- FOOTER -->
     <footer class="footer">
         <div class="container">
             <div class="footer-top">
                 <div class="footer-brand">
                     <div class="footer-logo">Mahreen<em>Indonesia</em></div>
                     <p class="footer-tagline">Creative · Digital · Social Company</p>
+                    <div class="footer-flag" aria-hidden="true">
+                        <span class="ff-red"></span>
+                        <span class="ff-white"></span>
+                    </div>
                 </div>
                 <div class="footer-links-col">
                     <div class="fl-heading">Navigasi</div>
@@ -316,13 +414,14 @@
                 <div class="footer-links-col">
                     <div class="fl-heading">Kontak</div>
                     <a href="mailto:info@mahreenindonesia.com">info@mahreenindonesia.com</a>
+                    <a href="https://www.mahreenindonesia.com" target="_blank" rel="noopener">mahreenindonesia.com</a>
                     <a href="tel:+6289652647385">+62 896-5264-7385</a>
-                    <span class="footer-addr">Jl. Kebon Kopi No. 153<br>Kota Cimahi, Jawa Barat 40535</span>
+                    <span class="footer-addr">Jl. Kebon Kopi No. 153, Kota Cimahi<br>Jawa Barat 40535</span>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 Mahreen Indonesia. No. AHU-A089408.AH.01.30 Tahun 2026</p>
-                <p class="footer-theme">Berkarya Untuk Indonesia</p>
+                <p>&copy; 2026 Mahreen Indonesia · No. AHU-A089408.AH.01.30 Tahun 2026</p>
+                <p class="footer-theme">Berkarya Untuk Indonesia 🇮🇩</p>
             </div>
         </div>
     </footer>
